@@ -11,8 +11,10 @@ After installing Python, to access the various valuable packages you can get the
 # Installing Pip
 pip is already installed if you are using Python 3 downloaded from python.org. You can use the following command to check if pip is installed on your system or not?
 * Windows: 
-`C:\> py -m pip --version`
-`pip X.Y.Z from ...\site-packages\pip (python X.Y)`
+```python
+C:\> py -m pip --version`
+pip X.Y.Z from ...\site-packages\pip (python X.Y)`
+
 * Unix/macOS: 
 `$ python -m pip --version
 pip X.Y.Z from .../site-packages/pip (python X.Y)`
