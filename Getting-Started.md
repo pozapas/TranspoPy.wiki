@@ -33,3 +33,4 @@ If you see a message like the one below, pip is installed on your Windows; other
 
 # Installing Anaconda:
 Anaconda is one of the easiest ways to access packages developed for the R and Python programming languages. Anaconda can be easily downloaded through its [official website](https://www.anaconda.com/products/individual). Once Anaconda is installed on your system, it is easily accessible via Anaconda Prompt on Windows or Terminal on Linux and macOS.
+You can also install Miniconda instead of Anaconda. According to its [official site](https://docs.conda.io/en/latest/miniconda.html) Miniconda is a free minimal installer for conda. It is a small, bootstrap version of Anaconda that includes only conda, Python, the packages they depend on, and a small number of other useful packages, including pip, zlib and a few others. Use the `conda install command` to install 720+ additional conda packages from the Anaconda repository.
