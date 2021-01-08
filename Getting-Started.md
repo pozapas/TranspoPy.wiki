@@ -1,3 +1,8 @@
+This page contains content that is a prerequisite for this course. These include the following:
+* [Installing Python](#Installing Python)
+* [Installing pip](#Installing pip)
+* [Installing Anaconda](#Installing Anaconda)
+
 # Installing Python
 To start this course, you need first to install Python on your operating system. You can easily download and install this programming language through its [official website](https://www.python.org/). Installing this language for your operating system is very easy, but you can also use the following guides:
 * [Using Python on Windows](https://docs.python.org/3/using/windows.html)
@@ -27,4 +32,4 @@ If you see a message like the one below, pip is installed on your Windows; other
 
 
 # Installing Anaconda:
-Anaconda is one of the easiest ways to access packages developed for the R and Python programming languages. Anaconda can be easily downloaded through its [official website](https://www.anaconda.com/products/individual).
+Anaconda is one of the easiest ways to access packages developed for the R and Python programming languages. Anaconda can be easily downloaded through its [official website](https://www.anaconda.com/products/individual). Once Anaconda is installed on your system, it is easily accessible via Anaconda Prompt on Windows or Terminal on Linux and macOS.
