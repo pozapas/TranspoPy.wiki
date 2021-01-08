@@ -25,3 +25,6 @@ If you see a message like the one below, pip is installed on your Windows; other
 
 * **Unix/macOS:** You can install pip on Unix / macOS via this [link](https://ahmadawais.com/install-pip-macos-os-x-python/).
 
+
+# Installing Anaconda:
+Anaconda is one of the easiest ways to access packages developed for the R and Python programming languages. Anaconda can be easily downloaded through its [official website](https://www.anaconda.com/products/individual).
