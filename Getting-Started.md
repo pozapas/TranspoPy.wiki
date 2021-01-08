@@ -10,7 +10,7 @@ After installing Python, you can get the various valuable packages through Pip o
 
 # Installing Pip
 pip is already installed if you are using Python 3 downloaded from python.org. You can use the following command to check if pip is installed on your system or not?
-* Windows: `pip help`
+### Windows: `pip help`
 
 If you see a message like the one below, pip is installed on your Windows; otherwise, you can follow the steps below to install pip.
 
