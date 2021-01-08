@@ -6,11 +6,16 @@ To start this course, you need first to install Python on your operating system.
 * [How To Install Python 3 On Windows 10](https://phoenixnap.com/kb/how-to-install-python-3-windows)
 * [How To Install Python (Persian version)](https://blog.faradars.org/%D9%86%D8%B5%D8%A8-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D8%AF%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2/)
 
-After installing Python, to access the various valuable packages you can get them through Pip or Anaconda.
+After installing Python, you can get the various valuable packages through Pip or Anaconda.
 
 # Installing Pip
 pip is already installed if you are using Python 3 downloaded from python.org. You can use the following command to check if pip is installed on your system or not?
 * Windows: `pip help`
+If you see a message like the one below, pip is installed on your Windows; otherwise, you can follow the steps below to install pip.
+
 ![2021-01-08_16-25-36](https://user-images.githubusercontent.com/8090866/104019939-a7ca4d80-51d1-11eb-9005-f79b4d331798.png)
+
+
+
 * Unix/macOS: 
 
