@@ -13,7 +13,7 @@ pip is already installed if you are using Python 3 downloaded from python.org. Y
 * Windows: 
 ```python
 C:\> py -m pip --version`
-pip X.Y.Z from ...\site-packages\pip (python X.Y)`
+pip X.Y.Z from ...\site-packages\pip (python X.Y)```
 
 * Unix/macOS: 
 `$ python -m pip --version
