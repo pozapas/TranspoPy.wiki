@@ -17,9 +17,11 @@ If you see a message like the one below, pip is installed on your Windows; other
 ![2021-01-08_16-25-36](https://user-images.githubusercontent.com/8090866/104019939-a7ca4d80-51d1-11eb-9005-f79b4d331798.png)
 
 
-1- Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py).
-2- Open a Command Prompt and navigate to the folder containing the get-pip.py.
-3- Run `python get-pip.py`
-4- You can upgrade pip with `python -m pip install --upgrade pip`
+1. Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py).
+2. Open a Command Prompt and navigate to the folder containing the get-pip.py.
+3. Run `python get-pip.py`
+4. You can upgrade pip with `python -m pip install --upgrade pip`
+
+
 * Unix/macOS: 
 
