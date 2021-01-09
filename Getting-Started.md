@@ -31,7 +31,17 @@ If you see a message like the one below, pip is installed on your Windows; other
 * **Unix/macOS:** You can install pip on Unix / macOS via this [link](https://ahmadawais.com/install-pip-macos-os-x-python/).
 
 
-# Installing Anaconda:
+# Installing Anaconda
 Anaconda is one of the easiest ways to access packages developed for the R and Python programming languages. Anaconda can be easily downloaded through its [official website](https://www.anaconda.com/products/individual). Once Anaconda is installed on your system, it is easily accessible via Anaconda Prompt on Windows or Terminal on Linux and macOS.
 
 You can also install Miniconda instead of Anaconda. According to its [official website](https://docs.conda.io/en/latest/miniconda.html) Miniconda is a free minimal installer for conda. It is a small, bootstrap version of Anaconda that includes only conda, Python, the packages they depend on, and a small number of other useful packages, including pip, zlib and a few others. Use the `conda install command` to install 720+ additional conda packages from the Anaconda repository.
+
+# Installing Jupyter
+[Jupyter ](https://jupyter.org/)is a free, open-source, collaborative online tool regarded as a computing notebook for data scientists. You can integrate your codes, outputs, and multimedia resources in a single document. You can read this useful article about [Why Jupyter is data scientists’ computational notebook of choice](https://www.nature.com/articles/d41586-018-07196-1). 
+Jupyter developed a web-based interactive environment for data analysis that has been called [JupyterLab](https://youtu.be/A5YyoCKxEOU). JupyterLab can support a wide variety of workflows in scientific computing and machine learning.  In JupyterLab, you can open and edit multiple notebooks simultaneously. And use the packages.
+You can install JupyterLab using the following methods:
+* Using pip: `pip install jupyterlab`
+* Using Anaconda and Miniconda: `conda install -c conda-forge jupyterlab`
+
+After installing JupyterLab, you can run it using the `jupyter lab` command. JupyterLab will open automatically in your browser.
+ 
