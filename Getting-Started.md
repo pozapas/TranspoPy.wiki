@@ -2,7 +2,7 @@ This page contains content that is a prerequisite for this course. These include
 * [Installing Python](#installing-python)
 * [Installing pip](#installing-pip)
 * [Installing Anaconda](#installing-anaconda)
-* [Installing Jupyter] (#installing-jupyter)
+* [Installing Jupyter](#installing-jupyter)
 
 # Installing Python
 To start this course, you need first to install Python on your operating system. You can easily download and install this programming language through its [official website](https://www.python.org/). Installing this language for your operating system is very easy, but you can also use the following guides:
