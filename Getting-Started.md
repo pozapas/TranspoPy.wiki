@@ -2,6 +2,7 @@ This page contains content that is a prerequisite for this course. These include
 * [Installing Python](#installing-python)
 * [Installing pip](#installing-pip)
 * [Installing Anaconda](#installing-anaconda)
+* [Installing Jupyter] (#installing-jupyter)
 
 # Installing Python
 To start this course, you need first to install Python on your operating system. You can easily download and install this programming language through its [official website](https://www.python.org/). Installing this language for your operating system is very easy, but you can also use the following guides:
@@ -38,6 +39,7 @@ You can also install Miniconda instead of Anaconda. According to its [official w
 
 # Installing Jupyter
 [Jupyter ](https://jupyter.org/)is a free, open-source, collaborative online tool regarded as a computing notebook for data scientists. You can integrate your codes, outputs, and multimedia resources in a single document. You can read this useful article about [Why Jupyter is data scientists’ computational notebook of choice](https://www.nature.com/articles/d41586-018-07196-1). 
+
 Jupyter developed a web-based interactive environment for data analysis that has been called [JupyterLab](https://youtu.be/A5YyoCKxEOU). JupyterLab can support a wide variety of workflows in scientific computing and machine learning.  In JupyterLab, you can open and edit multiple notebooks simultaneously. And use the packages.
 You can install JupyterLab using the following methods:
 * Using pip: `pip install jupyterlab`
